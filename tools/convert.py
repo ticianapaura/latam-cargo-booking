@@ -31,7 +31,7 @@ SCREENS = {
 }
 NAME = {k: v[0] for k, v in SCREENS.items()}
 
-# The design canvas is the LATAM Cargo case study. The prototype is rebranded to the fictional
+# The design canvas is the original client case study. The prototype is rebranded to the white-label
 # CargoPilot AI at generation time, so the canvas stays as it is.
 LOGO = re.compile(r'<div style="display: flex; align-items: center; gap: 8px"><div style="display: flex; flex-direction: column; gap: 2px">.*?CARGO</div></div></div>', re.S)
 BRAND = [

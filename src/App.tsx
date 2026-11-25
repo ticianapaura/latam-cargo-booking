@@ -176,8 +176,8 @@ function Index() {
         <p>
           Design by <a href="https://ticianapaura.github.io/">Ticiana Paura</a>. Front end built with AI assistance
           (Claude): React and TypeScript, with unit and end-to-end tests. Case study on{" "}
-          <a href="https://www.behance.net/ticianne" target="_blank" rel="noopener">Behance</a>. Concept project:
-          CargoPilot AI is fictional, and its flights, prices and bookings are synthetic.
+          <a href="https://www.behance.net/ticianne" target="_blank" rel="noopener">Behance</a>. Real project,
+          shown as a white label due to confidentiality policies. Flights, prices and bookings are synthetic.
         </p>
       </footer>
     </main>

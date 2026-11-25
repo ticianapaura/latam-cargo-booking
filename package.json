@@ -2,7 +2,7 @@
   "name": "cargopilot-ai",
   "version": "1.0.0",
   "private": true,
-  "description": "CargoPilot AI (fictional): playable front end of an air cargo booking flow, with its edge cases. Concept project.",
+  "description": "CargoPilot AI (white label): playable front end of an air cargo booking flow, with its edge cases.",
   "type": "module",
   "scripts": {
     "dev": "node tools/build.mjs --dev",

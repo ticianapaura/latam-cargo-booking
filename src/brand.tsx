@@ -1,4 +1,4 @@
-/* CargoPilot AI: a fictional brand for this concept prototype.
+/* CargoPilot AI: the white-label brand that stands in for the real client (confidentiality).
    One mark used everywhere: the live app's header, the screens generated from the design canvas, and the index. */
 
 export const BRAND = "CargoPilot AI";

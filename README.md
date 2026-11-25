@@ -6,7 +6,7 @@ A playable prototype of an **air cargo booking agent with human-in-the-loop appr
 
 > **Mock mode, no language model.** The agent is deterministic: rule-based reading of the goal, a state-based planner and mock tools over synthetic data. Nothing in it is LLM-powered, and every screen says so.
 >
-> **Concept project.** CargoPilot AI is a fictional brand. Flights (CP…), air waybills (000-…), prices and bookings are synthetic. The original booking case study was made for LATAM Cargo; this prototype is not affiliated with LATAM Airlines Group.
+> **Real project, shown as a white label.** Due to confidentiality policies, the client's brand is replaced by CargoPilot AI. Flights (CP…), air waybills (000-…), prices and bookings are synthetic.
 
 ## Front end built with AI assistance
 
@@ -15,7 +15,7 @@ I designed the experience and built this front end with an AI coding assistant (
 | | What it is | Status |
 | --- | --- | --- |
 | **AI-assisted front-end development** | Design by me; React + TypeScript code, design-canvas screens and test suites written with Claude, reviewed and directed by me. | Done. |
-| **CargoPilot's agent** | A feature of the fictional product: an agent that plans a booking, calls tools, asks for approval and books. | Built and tested in mock mode (`src/agent/`). No language model is called. |
+| **CargoPilot's agent** | An agent feature of the product: an agent that plans a booking, calls tools, asks for approval and books. | Built and tested in mock mode (`src/agent/`). No language model is called. |
 
 ## Two ways to book, two case studies
 
@@ -117,7 +117,7 @@ No results, someone else's booking and no connection.
 - **React 19 + TypeScript**, bundled with **esbuild** into `assets/`, so GitHub Pages serves the repo root with no build step on the server.
 - **The live app** (`src/proto/`) is a working version of the booking: real form controls (an accessible dropdown with keyboard support, unit selectors, chips, text areas with a character counter, date picker, file upload), the validation rules and error copy from the case study, a live booking summary and rate, the header search with suggestions, loading, no results, no access and offline, the "Leave this booking?" guard and My bookings filters.
 - **Flows** (`src/flows.tsx`) are plain data: each step opens a page of the live app with a preset of data and state (for example, Step 1 with the invalid values that trigger the error summary). Navigating inside the app moves the flow along when that page is part of it. Adding a flow means adding an entry, and it shows up in the index automatically.
-- **Design screens** (`src/screens/`) are generated from the design canvas with `tools/convert.py`, which also applies the CargoPilot AI brand (mark, name, flight and AWB codes), so the original LATAM Cargo canvas stays untouched. The tracking screens and two edge cases (flight full, session expired) are shown from there, wired to the menu and tabs.
+- **Design screens** (`src/screens/`) are generated from the design canvas with `tools/convert.py`, which also applies the CargoPilot AI brand (mark, name, flight and AWB codes), so the original design canvas stays untouched. The tracking screens and two edge cases (flight full, session expired) are shown from there, wired to the menu and tabs.
 - **Routing** uses the URL hash (`#/flow/<id>/<step>`), so every screen has a shareable link and the browser's back button works.
 - `?embed=1` plays an autoplay reel of the key screens, used for the preview in my portfolio.
 
@@ -126,7 +126,7 @@ src/
   main.tsx          entry point
   App.tsx           index of flows, flow player, routing, embed reel
   flows.tsx         every flow, grouped like the flow map
-  brand.tsx         the CargoPilot AI mark (fictional brand)
+  brand.tsx         the CargoPilot AI mark (white-label brand)
   proto/            the live booking app
     data.ts         booking data, options, validation rules, rate and search
     ui.tsx          shell, stepper, fields, dropdown, chips, summary
